@@ -40,3 +40,24 @@
 | MVU_Remarks | string | 备注消息 |  |
 | MVU_Type | int | POI 类别，为 0 表示 全景 |  |
 | MVU_TypeText | string | POI 类别名称，如 全景，食堂 |  | 
+
+
+**1、获得 POI 信息点记录**  
+
+请求地址:  api/PoiChild/{start}/{limit}
+          api/PoiChild/{start}/{limit}?key=XXXX
+   
+请求方式:  get
+
+请求示例:  api/PoiChild/0/10
+          api/PoiChild/0/10?key=hello
+
+Desc: {start},{limit} 为参数，值必须为 int 类型，start 参数值不能少于0, limit 参数不能小于1,参数 key 为搜索关键词，不需要使用第一个地址即可，
+
+输出：  
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| total | int | 记录总数 |  |  
+| status| bool| 表示本次请求是否成功 |  |  
+| data | object[] | 返回数据 |  | 
