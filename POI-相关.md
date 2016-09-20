@@ -41,6 +41,7 @@
 | MVU_Type | int | POI 类别，为 0 表示 全景 |  |
 | MVU_TypeText | string | POI 类别名称，如 全景，食堂 |  | 
 
+ 
 
 **2、获得 POI 信息点记录**  
 
