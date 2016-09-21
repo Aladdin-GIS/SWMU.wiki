@@ -107,7 +107,7 @@ Desc: {start},{limit} 为参数，值必须为 int 类型，start 参数值不�
 
 **4、根据 POI 的主键key获取对应的该对象的 POI 信息点的数据**
 
-请求地址:  api/Poi/{id}
+请求地址:  api/Poi/Type/{id}
 
 请求方式:  get
 
