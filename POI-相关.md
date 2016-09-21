@@ -104,3 +104,38 @@ Desc: {start},{limit} 为参数，值必须为 int 类型，start 参数值不�
 | MPI_TypeText | string | POI 类别名称，如 全景，食堂 |  | 
 | MPI_Order | int | 用于排序 |  | 
 | ViewUrl | object[] | 表示当前 POI 类别的 POI 信息点 |  |
+
+**4、根据 POI 的主键key获取对应的该对象的 POI 信息点的数据**
+
+请求地址:  api/Poi/{id}
+
+请求方式:  get
+
+输入：  
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| id | int | 要查询的POI 的主键key |  |  
+
+输出：  
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| total | int | 记录总数 |  |  
+| status| bool| 表示本次请求是否成功 |  |  
+| data | object[] | 返回数据 |  | 
+
+返回对象: object
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| Id | int | Key |  |  
+| MVU_Url | string | 该信息点表示全景时，该值有效表示一个 url 地址 |  |  
+| MVU_POIId | int | 关联 POI，表示父类 Id |  | 
+| MVU_Name | string | POI 信息点名称 |  | 
+| MVU_X | double | POI 信息点 X坐标 |  | 
+| MVU_Y | double | POI 信息点 Y坐标 |  |
+| MVU_Icon | string | POI 信息点 图标地址 |  |
+| MVU_Remarks | string | 备注消息 |  |
+| MVU_Type | int | POI 类别，为 0 表示 全景 |  |
+| MVU_TypeText | string | POI 类别名称，如 全景，食堂 |  | 
