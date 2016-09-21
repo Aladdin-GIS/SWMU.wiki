@@ -12,19 +12,6 @@
 | status| bool| 表示本次请求是否成功 |  |  
 | data | object[] | 返回数据 |  |  
 
-返回对象: object
-
-| 名称 | 类型 | 注释 | 默认值 |  
-| ----- | ----- | ----- | ---- |  
-| Id | int | Key |  |  
-| MPI_Name | string | POI 名称 |  |  
-| MPI_Summary | string | POI 简介 |  |  
-| MPI_Description | string | POI 详细介绍 |  |  
-| MPI_Icon | string | POI 图标地址 |  | 
-| MPI_Type | int | POI 类别，为 0 表示 全景 |  | 
-| MPI_TypeText | string | POI 类别名称，如 全景，食堂 |  | 
-| MPI_Order | int | 用于排序 |  | 
-| ViewUrl | object[] | 表示当前 POI 类别的 POI 信息点 |  |
 
 返回对象: ViewUrl 
 
@@ -88,3 +75,32 @@ Desc: {start},{limit} 为参数，值必须为 int 类型，start 参数值不�
 | MVU_Remarks | string | 备注消息 |  |
 | MVU_Type | int | POI 类别，为 0 表示 全景 |  |
 | MVU_TypeText | string | POI 类别名称，如 全景，食堂 |  | 
+
+
+**3、获取 POI 类型数据，本次请求不会返回对象包括的子对象 POI 信息点的数据**
+
+请求地址:  api/Poi/Type
+
+请求方式:  get
+
+输出：  
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| total | int | 记录总数 |  |  
+| status| bool| 表示本次请求是否成功 |  |  
+| data | object[] | 返回数据 |  | 
+
+返回对象: object
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| Id | int | Key |  |  
+| MPI_Name | string | POI 名称 |  |  
+| MPI_Summary | string | POI 简介 |  |  
+| MPI_Description | string | POI 详细介绍 |  |  
+| MPI_Icon | string | POI 图标地址 |  | 
+| MPI_Type | int | POI 类别，为 0 表示 全景 |  | 
+| MPI_TypeText | string | POI 类别名称，如 全景，食堂 |  | 
+| MPI_Order | int | 用于排序 |  | 
+| ViewUrl | object[] | 表示当前 POI 类别的 POI 信息点 |  |
