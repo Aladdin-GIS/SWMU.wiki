@@ -32,23 +32,23 @@
 
 **2、分页获得 POI 信息点记录**  
 
-请求地址:  api/PoiChild/{start}/{limit}
+请求地址:  api/PoiChild/{pageIndex}/{limit}
 
-          api/PoiChild/{start}/{limit}?key=XXXX
+          api/PoiChild/{pageIndex}/{limit}?key=XXXX
    
 请求方式:  get
 
-请求示例:  api/PoiChild/0/10
+请求示例:  api/PoiChild/1/10
 
-          api/PoiChild/0/10?key=hello
+          api/PoiChild/1/10?key=hello
 
-Desc: {start},{limit} 为参数，值必须为 int 类型，start 参数值不能少于0, limit 参数不能小于1,参数 key 为搜索关键词，不需要使用第一个地址即可，
+Desc: {pageIndex},{limit} 为参数，值必须为 int 类型，pageIndex参数值不能少于1, limit 参数不能小于1,参数 key 为搜索关键词，不需要使用第一个地址即可，
 
 输入：  
 
 | 名称 | 类型 | 注释 | 默认值 |  
 | ----- | ----- | ----- | ---- |  
-| start | int | 本次请求数据起始位置 |  |  
+| pageIndex | int | 本次请求的页码 |  |  
 | limit | int| 本次请求数据大小 |  |  
 | key | string | POI名称的模糊匹配 |  |  
 
