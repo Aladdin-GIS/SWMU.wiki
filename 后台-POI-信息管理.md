@@ -31,7 +31,7 @@
 | TypeText | string | POI 类别文本 |  | 
 
 
-**1、根据ID获得对应的非全景类型的POI信息**  
+**2、根据ID获得对应的非全景类型的POI信息**  
 
 请求地址:  api/Concat/PoiChild/{id}
 
@@ -62,3 +62,27 @@
 | MVU_IsView | bool | 是否为全景类型 |  |
 | MVU_X | double | POI 中心点X坐标 |  |
 | MVU_Y | double | POI 中心点Y坐标 |  |
+
+
+**3、添加一个非全景类型的POI信息对象** 
+
+请求地址:  api/Concat/PoiChild
+
+请求方式:  post
+
+输入：  
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| Name | string | POI 的名称 |  |  
+| Type | int | POI 的类型 |  |  
+| CenterX | double | POI 中心点X坐标 |  |
+| CenterY | double | POI 中心点Y坐标 |  | 
+
+输出：  
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| total | int | 记录总数 |  |  
+| status| bool| 表示本次请求是否成功 |  |  
+| data | object[] | 返回数据 |  |  
