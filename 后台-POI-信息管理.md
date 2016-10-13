@@ -86,3 +86,45 @@
 | total | int | 记录总数 |  |  
 | status| bool| 表示本次请求是否成功 |  |  
 | data | object[] | 返回数据 |  |  
+
+**4、根据ID批量删除POI信息点的数据** 
+
+请求地址:  api/Concat/PoiChild
+
+请求方式:  delete
+
+// 请求 ContentType 为 application/x-www-formurlencoded
+// 参数为 {"":1,2,3,4,5}
+
+输出：  
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| total | int | 记录总数 |  |  
+| status| bool| 表示本次请求是否成功 |  |  
+| data | object[] | 返回数据 |  |  
+
+**5、根据ID更新POI信息点的数据** 
+
+请求地址:  api/Concat/PoiChild/{id}
+
+请求方式:  put
+
+输入：  
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| id | int | 要更新的主键 |  | 
+| Id | int | 要更新的主键 |  |  
+| Name | string | POI 的名称 |  |  
+| Type | int | POI 的类型 |  |  
+| CenterX | double | POI 中心点X坐标 |  |
+| CenterY | double | POI 中心点Y坐标 |  | 
+
+输出：  
+
+| 名称 | 类型 | 注释 | 默认值 |  
+| ----- | ----- | ----- | ---- |  
+| total | int | 记录总数 |  |  
+| status| bool| 表示本次请求是否成功 |  |  
+| data | object[] | 返回数据 |  |
