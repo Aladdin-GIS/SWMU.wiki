@@ -9,7 +9,7 @@
 | 名称 | 类型 | 注释 | 默认值 |  
 | ----- | ----- | ----- | ---- |  
 | page | int | 页码 |  |  
-| paegSize | int | 每一页的数据大小 |  |  
+| pageSize | int | 每一页的数据大小 |  |  
 | key | string | 搜索关键词，匹配 POI 名称 |  | 
 | type | int | POI 的类型 |  |  
 
